@@ -5,4 +5,14 @@ function getTodayDate(date = new Date()) {
   const day = String(date.getDate()).padStart(2, "0");
   return `${year}-${month}-${day}`;
 }
+class Expense {
+  constructor({ id, description, amount, category, date = getTodayDate() }) {
+    this.id = id;
+    this.description = description;
+    this.amount = Number(amount);
+    this.category = category;
+    this.date = date;
+  }
+}
+
 
