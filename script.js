@@ -14,5 +14,10 @@ class Expense {
     this.date = date;
   }
 }
+class ExpenseTracker {
+  constructor(storageKey = "expenses") {
+    this.storageKey = storageKey;
+    this.expenses = this.load();
+  }
 
-
+}
