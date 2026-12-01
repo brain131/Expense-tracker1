@@ -146,6 +146,7 @@ if (typeof document !== "undefined") {
 
         const deleteBtn = document.createElement("button");
         deleteBtn.type = "button";
+        deleteBtn.className = "delete-btn";
         deleteBtn.textContent = "Delete";
         deleteBtn.addEventListener("click", () => {
           tracker.removeExpense(id);
